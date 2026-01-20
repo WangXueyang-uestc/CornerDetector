@@ -1,0 +1,13 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 训练输出和权重
+outputs/
+*.ckpt
+*.npy
+
+# 日志文件
+*.tfevents.*
+
+# 数据集（如果数据集很大）

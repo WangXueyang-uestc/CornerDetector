@@ -1,0 +1,1 @@
+# CornerDetector modules package
