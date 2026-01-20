@@ -2,10 +2,7 @@
 
 ## 快速开始
 
-### 1. 环境与依赖（给别人用）
-
-推荐用 **conda 创建一个新环境**（环境名随意，比如 `cornerdetector`），然后安装依赖：
-
+### 1. 环境与依赖
 ```bash
 conda create -n cornerdetector python=3.10 -y
 conda activate cornerdetector
@@ -19,7 +16,7 @@ pip install pytorch-lightning einops timm pillow numpy matplotlib
 
 ### 1.1 已验证版本（仅供参考，不要求环境名一致）
 
-我们跑通的一套版本（供对齐排错用）：
+跑通的一套版本（供对齐排错用）：
 - **Python**: 3.10.19
 - **PyTorch**: 2.5.1+cu118（CUDA 11.8）
 - **torchvision**: 0.20.1+cu118
